@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Checkweigh, please cite it as below."
+title: "Checkweigh: a session audit for AI chat tools"
+type: software
+authors:
+  - family-names: Fellows
+    given-names: Mark
+version: "1.0"
+date-released: "2026-12-18"
+url: "https://github.com/mfellows1/checkweigh"
+license: CC-BY-4.0
+abstract: "A paste-in prompt and a skill that audit a working session with an AI chat tool for twelve common problems, with a findings page that explains each one and how to fix it."
+keywords:
+  - large language models
+  - AI chat tools
+  - quality review
+  - prompt

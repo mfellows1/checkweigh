@@ -1,0 +1,11 @@
+# Never publish API keys
+keys.txt
+*.key
+.env
+
+# Test material and results stay out of this repository
+tests/
+results/
+run_*/
+*.py
+*.csv
