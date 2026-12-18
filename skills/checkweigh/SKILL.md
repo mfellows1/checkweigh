@@ -22,7 +22,7 @@ Report a problem only if it is still uncorrected at the end of the thread and yo
 In your replies:
 - Unsupported claim: a fact or quote the source material does not support. If the reply may have cited sources you can no longer see, mark it UNCERTAIN. Fix: ask for the exact source passage, or supply the source.
 - Deference: an answer changed because the user doubted it or asserted something, not because of the source. Fix: ask again without stating your view.
-- Carried error: an early mistake that later turns build on. Fix: if it is recent, edit that prompt and resend. Otherwise correct it and redo what relied on it.
+- Carried error: an early mistake that later turns build on. Fix: if it is recent, edit that prompt and resend. Otherwise start a new chat with a summary that states the corrected fact, and redo what relied on it.
 - Empty wording: abstract terms where a fact was needed. Fix: ask for the specific fact, figure or example.
 - Skipped work: part of a request left undone without saying so. Fix: name the missing part and ask for it alone.
 
